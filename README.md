@@ -24,8 +24,8 @@ Exploratory Data Analysis of 240 countries using data from RapidAPI. Uncovers in
 - Scatter matrices for relationships
 
 ## Files
-- `main.ipynb` - Clean analysis notebook (for readers)
-- `main_copy.ipynb` - Data cleaning & preparation notebook
+- `eda_analysis.ipynb` - Clean analysis notebook (for readers)
+- `get_data_from_api.ipynb` - Data gathering, Data cleaning & preparation notebook
 - `country_codes_population_gdp_dataset.csv` - Final dataset (240 rows)
 - `report.html` - Automated pandas profiling report
 
