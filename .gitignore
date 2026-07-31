@@ -1,0 +1,28 @@
+
+# Virtual environments
+.venv/
+.venv312/
+.venv313/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated report (regenerate via the notebook's Automated Profiling Report section)
+report.html
+
+# Secrets / credentials
+.env
+*.pem
+credentials.json
+secrets.*
+
+# Claude Code local settings (machine-specific, not meant to be shared)
+.claude/settings.local.json
+
+# macOS
+.DS_Store
